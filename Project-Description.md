@@ -8,4 +8,4 @@ Mainly, we will use the price datasets from "Zillow Real Estate Research" (price
 
 [See our current progress](https://github.com/jrieke/COGS121FinalProject/wiki/Progress)
 
-![Median Sale Price vs Year in San Diego](http://s18.postimg.org/5cm94clxz/Price_development_SD.png)
+![Median Sale Price vs Year in San Diego](http://i57.tinypic.com/2ry1pqa.jpg)
