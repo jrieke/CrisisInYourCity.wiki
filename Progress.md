@@ -1,3 +1,1 @@
-05/05
-
-Settled on basic idea and contents
+**05/05**: Settled on basic idea and contents
