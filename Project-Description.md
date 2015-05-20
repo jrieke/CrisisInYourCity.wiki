@@ -2,9 +2,8 @@
 
 **Team members**: Johannes Rieke, Chris Blum, Sindre Magnussen, Petter Astrup, Nemanja Aksic
 
-In our project, we will present the historic development of the housing situation in San Diego until today. The webpage will lay emphasis on certain events (the financial crisis, situation today, ...) to lead the user through the data. The most important visualizations will be maps that show the regional differences within the city - time development could then be shown by animation.
-
-Mainly, we will use the price datasets from "Zillow Real Estate Research" (prices per neighborhood, from 1996 to 2015). Other datasets (for example demographics) may be incorporated as needed.
+In our project, we want to show how the financial crisis affected the housing market in San Diego. For this, we will visualize datasets from "Zillow Real Estate Research" on an interactive web page. By using the local example of San Diego, we enable people to connect to the data and see which impact the crisis had on their immediate environment. 
+If time permits, we will expand the site to show the development in other cities and/or incorporate datasets from other realms (for example crime data).
 
 [See our current progress](https://github.com/jrieke/COGS121FinalProject/wiki/Progress)
 
