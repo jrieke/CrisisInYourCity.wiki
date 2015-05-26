@@ -1,3 +1,5 @@
+**05/26**: Switched to use zip-code data instead of neighborhood data. Will change the design in the frontend to match this changes. If there is no good way to display zip-code data, we will make our own database with the neighborhood data. The server code has been refactored.
+
 **05/20**: Finished first draft of layout and visualizations ([here](http://crisis-san-diego.herokuapp.com/)), created a few layout variations for user testing, set up node to connect to database and read first datasets, started looking into LeapMotion support
 
 **05/08**: Switched project focus to financial crisis, discussed content and design, finished assignment 3 ([Deliverables](https://drive.google.com/folderview?id=0B2xSDxvcBl6Kfk1VVlc4eDBBRFRiTXh5ZHlOTVFvd3RuVUxGU1h4a3RNWXpvRjNZLXFyM3c&usp=sharing))
