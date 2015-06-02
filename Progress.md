@@ -1,3 +1,5 @@
+**06/01**: Running with zip-code data. Have attached the frontend to the backend. Some minor fixes in frontend required. Got access to some of the needed metro data. "Sold for Loss" by metro is not available anymore on Zillow, have requested that data directly from Zillow and will hopefully get it implemented in time. "Median Sale Price" by metro mistaken by the Delphi team as "Median Sale Price per sqft.". Some averaging of data might be implemented if needed.
+
 **05/26**: Switched to use zip-code data instead of neighborhood data. Will change the design in the frontend to match this changes. If there is no good way to display zip-code data, we will make our own database with the neighborhood data. The server code has been refactored.
 
 **05/20**: Finished first draft of layout and visualizations ([here](http://crisis-san-diego.herokuapp.com/)), created a few layout variations for user testing, set up node to connect to database and read first datasets, started looking into LeapMotion support
