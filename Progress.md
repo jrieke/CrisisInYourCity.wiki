@@ -1,3 +1,9 @@
+**06/05**: Extended the back- and frontend to show data for other cities (so far: San Diego, Los Angeles, San Francisco).
+
+**06/03**: Implemented averaging of data to make it look nicer (less missing values) and make frontend more performant. 
+
+**06/02**: Made visualizations interact with each other (for example, by selecting an area in the map, the values for that area show up in the other charts).
+
 **06/01**: Running with zip-code data. Have attached the frontend to the backend. Some minor fixes in frontend required. Got access to some of the needed metro data. "Sold for Loss" by metro is not available anymore on Zillow, have requested that data directly from Zillow and will hopefully get it implemented in time. "Median Sale Price" by metro mistaken by the Delphi team as "Median Sale Price per sqft.". Some averaging of data might be implemented if needed to make the data representation nicer.
 
 **05/26**: Switched to use zip-code data instead of neighborhood data. Will change the design in the frontend to match this changes. If there is no good way to display zip-code data, we will make our own database with the neighborhood data. The server code has been refactored.
