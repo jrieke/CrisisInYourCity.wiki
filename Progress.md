@@ -1,3 +1,9 @@
+**06/10**: Submitted final project report
+
+**06/09**: Gave final class presentation
+
+**06/08**: Extended back- and frontend to show data for all cities in California and New York, implemented search for cities on the front page, fixed final issues
+
 **06/05**: Extended the back- and frontend to show data for other cities (so far: San Diego, Los Angeles, San Francisco).
 
 **06/03**: Implemented averaging of data to make it look nicer (less missing values) and make frontend more performant. 
